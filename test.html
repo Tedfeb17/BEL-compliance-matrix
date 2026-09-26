@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Matrix Uploader</title>
+  </head>
+  <body style="font-family: sans-serif; padding: 2rem;">
+    <h2>Upload GeM PDF</h2>
+    <form action="http://localhost:3000/api/process" method="POST" enctype="multipart/form-data">
+      <input type="file" name="specDoc" accept=".pdf" required />
+      <button type="submit" style="margin-top: 10px; display: block;">Process Document</button>
+    </form>
+  </body>
+</html>

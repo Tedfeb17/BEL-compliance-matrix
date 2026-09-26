@@ -1,0 +1,33 @@
+# Python virtual environment
+venv/
+
+# Node dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment/secrets
+.env
+.env.*
+
+# Uploaded/generated files
+uploads/
+
+# Local AI models - keep locally, don't upload to GitHub
+models/*.gguf
+
+# Build/cache files
+dist/
+build/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
